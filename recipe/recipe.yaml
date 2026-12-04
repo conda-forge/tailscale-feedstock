@@ -1,5 +1,5 @@
 context:
-  version: "1.106.3"
+  version: "1.106.4"
 
 recipe:
   name: tailscale
@@ -7,7 +7,7 @@ recipe:
 
 source:
   - url: https://github.com/tailscale/tailscale/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 4ab9651d0cfe53b3bc20d919249537edf7500d563d49eadc9ef0188355017d37
+    sha256: 6bfa4ff98d97323bce5d6628b02263f6aa01ca9e956bcea1483ac8f68165a66b
   - url: https://raw.githubusercontent.com/golang/freetype/e2365dfdc4a05e4b8299a783240d4a7d5a65d4e4/LICENSE
     sha256: d3ba056adc2b7909e95681deaae397fb37c97ed491a920f491214f07b62c41d0
     file_name: LICENSE-golang-freetype
